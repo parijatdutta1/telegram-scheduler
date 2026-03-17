@@ -18,7 +18,7 @@ async def main():
     await client.start()
 
     scheduler = AsyncIOScheduler(timezone="Asia/Kolkata")
-    scheduler.add_job(send_message, "cron", minute="*/2")
+    scheduler.add_job(send_message, "cron", hour=22, minute=0)
 
     scheduler.start()
 
